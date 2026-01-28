@@ -2,7 +2,7 @@
 
 An AI-powered interactive tutor for Google Cloud Run, implemented as a [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server.
 
-📘 **[Read the Documentation](https://jasondavenport.github.io/cloud-run-tutor/)**
+📘 **[Read the Documentation](https://davenportjw.github.io/cloud-run-tutor/)**
 
 This project enables AI agents (like Claude or Gemini) to guide students through a structured Cloud Run curriculum, verifying their progress in real-time by executing `gcloud` commands against their actual Google Cloud projects.
 
