@@ -18,7 +18,7 @@ This project enables AI agents (like Claude or Gemini) to guide students through
 ## 🛠️ Usage
 
 ### Prerequisites
-*   Node.js v16+
+*   Node.js v24.13.0+
 *   `gcloud` CLI installed and authenticated.
 
 ### Installation & Build
