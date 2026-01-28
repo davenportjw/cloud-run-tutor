@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prerequisites - Cloud Run Tutor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#4285F4" />
+                <path d="M2 17L12 22L22 17" stroke="#4285F4" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M2 12L12 17L22 12" stroke="#4285F4" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            Cloud Run Tutor
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="prerequisites.html" class="active">Prerequisites</a>
+            <a href="mcp.html">MCP Guide</a>
+            <a href="lesson-1.html">Lesson 1</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>Prerequisites</h1>
+        <p>Before you start the tutor, you need to set up your environment. Don't worry, it's straightforward.</p>
+
+        <section class="card">
+            <h2>1. Google Cloud Project</h2>
+            <p>You need a Google Cloud Project to deploy your services to. This is where your resources live.</p>
+            <ul>
+                <li>Go to the <a href="https://console.cloud.google.com/projectcreate" target="_blank">Google Cloud
+                        Console</a>.</li>
+                <li>Create a new project (e.g., "cloud-run-learning").</li>
+                <li>Make sure billing is enabled (Cloud Run has a generous free tier).</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>2. Cloud Run Admin API</h2>
+            <p>APIs (Application Programming Interfaces) allow tools like this tutor to interact with Google Cloud
+                resources.</p>
+            <p>You must enable the <strong>Cloud Run Admin API</strong> for your project.</p>
+            <div class="code-block">
+                <pre><code>gcloud services enable run.googleapis.com</code></pre>
+            </div>
+            <p><em>(You can also do this in the Cloud Console under "APIs & Services").</em></p>
+        </section>
+
+        <section class="card">
+            <h2>3. gcloud CLI</h2>
+            <p>The Google Cloud CLI (`gcloud`) is the primary tool for managing Google Cloud resources from your
+                terminal.</p>
+            <a href="https://cloud.google.com/sdk/docs/install" target="_blank" class="btn btn-primary">Install gcloud
+                CLI</a>
+            <p style="margin-top: 1rem;">After installing, run:</p>
+            <pre><code>gcloud init</code></pre>
+        </section>
+
+        <section class="card">
+            <h2>4. Node.js</h2>
+            <p>The Cloud Run Tutor is built with Node.js. You need version <strong>22.x or higher</strong>.</p>
+            <pre><code>node --version</code></pre>
+            <p>If you don't have it, we recommend using <a href="https://github.com/nvm-sh/nvm" target="_blank">nvm</a>
+                (Node Version Manager) to install it:</p>
+            <pre><code>nvm install 22
+nvm use 22</code></pre>
+        </section>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="mcp.html" class="btn btn-primary">Next: Set up MCP &rarr;</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ for the Google Cloud Community.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

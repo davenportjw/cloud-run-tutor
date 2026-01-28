@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 1 - Cloud Run Tutor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#4285F4" />
+                <path d="M2 17L12 22L22 17" stroke="#4285F4" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M2 12L12 17L22 12" stroke="#4285F4" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            Cloud Run Tutor
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="prerequisites.html">Prerequisites</a>
+            <a href="mcp.html">MCP Guide</a>
+            <a href="lesson-1.html" class="active">Lesson 1</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>Lesson 1: Hello, Cloud Run!</h1>
+        <p>This is where the magic happens. We are going to deploy a simple container to Google Cloud Run.</p>
+
+        <section class="card">
+            <h2>The Goal</h2>
+            <p>Deploy a public web server that says "Hello, World!" (or something similar).</p>
+        </section>
+
+        <section class="card">
+            <h2>Step-by-Step Guide</h2>
+            <ol class="step-list">
+                <li>
+                    <strong>Open your AI Assistant</strong>
+                    <p>Open Antigravity (or your configured MCP client).</p>
+                </li>
+                <li>
+                    <strong>Start the Interaction</strong>
+                    <p>Type the following prompt:</p>
+                    <div class="copy-container">
+                        <button class="copy-btn" onclick="copyToClipboard('prompt-1')">Copy</button>
+                        <pre><code id="prompt-1">I want to start learning Cloud Run. What is the first step?</code></pre>
+                    </div>
+                </li>
+                <li>
+                    <strong>Follow the Instructions</strong>
+                    <p>The agent will check your status. It will likely ask you to run a command like:</p>
+                    <pre><code>gcloud run deploy hello-world --image us-docker.pkg.dev/cloudrun/container/hello --allow-unauthenticated</code></pre>
+                    <p><em>(Don't just copy this! Read what the agent tells you.)</em></p>
+                </li>
+                <li>
+                    <strong>Verify with the Agent</strong>
+                    <p>Once the command finishes, tell the agent "I did it." The agent will run its own verification
+                        tools to confirm the service is live.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="card" style="border-left: 4px solid var(--success-color, #34A853);">
+            <h3>🎉 What Success Looks Like</h3>
+            <p>You will have a URL ending in <code>.run.app</code>. When you click it, you'll see a web page running in
+                the cloud!</p>
+        </section>
+
+        <div style="margin-top: 3rem; text-align: center;">
+            <p>Ready for more? Ask the agent "What's next?" to continue to Lesson 2.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ for the Google Cloud Community.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

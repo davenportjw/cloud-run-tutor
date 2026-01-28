@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Guide - Cloud Run Tutor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#4285F4" />
+                <path d="M2 17L12 22L22 17" stroke="#4285F4" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M2 12L12 17L22 12" stroke="#4285F4" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+            Cloud Run Tutor
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="prerequisites.html">Prerequisites</a>
+            <a href="mcp.html" class="active">MCP Guide</a>
+            <a href="lesson-1.html">Lesson 1</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>What is MCP?</h1>
+        <p>The <strong>Model Context Protocol (MCP)</strong> is a standard that allows AI models (like Claude or Gemini)
+            to connect to external tools and data.</p>
+
+        <div class="card" style="background-color: #e8f0fe; border-color: #4285f4; color: #1a73e8;">
+            <p style="margin: 0;"><strong>In Simple Terms:</strong> It gives the AI "arms and legs" to check your work.
+                Instead of just <em>telling</em> you how to deploy, it can run verification commands to <em>see</em> if
+                you did it correctly.</p>
+        </div>
+
+        <h2>How to Configure</h2>
+        <p>You need an MCP-compatible client. We recommend <strong>Antigravity</strong>, but you can use any MCP client
+            (like Claude Desktop).</p>
+
+        <div class="card">
+            <h3>Antigravity Configuration</h3>
+            <p>Antigravity often detects MCP servers automatically or allows you to manage them via the "MCP Servers"
+                panel.</p>
+            <p>If you need to manually configure it, ensure the server is running and point Antigravity to it.</p>
+        </div>
+
+        <div class="card">
+            <h3>Claude Desktop / Other Clients</h3>
+            <p>1. Open your client's config file (e.g., <code>claude_desktop_config.json</code>):</p>
+
+            <p style="margin-top: 1rem;">2. Add the following configuration (replace the path with your actual path):
+            </p>
+
+            <div class="copy-container">
+                <button class="copy-btn" onclick="copyToClipboard('config-code')">Copy</button>
+                <pre><code id="config-code">{
+  "mcpServers": {
+    "cloud-run-tutor": {
+      "command": "node",
+      "args": ["/Users/jasondavenport/GitHub/cloud-run-tutor/dist/index.js"]
+    }
+  }
+}</code></pre>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Troubleshooting</h3>
+            <p>If the AI doesn't see the tools:</p>
+            <ul>
+                <li><strong>Check the MCP Panel:</strong> Ensure "cloud-run-tutor" is listed and running in
+                    Antigravity's MCP Servers panel.</li>
+                <li><strong>Restart:</strong> Try reloading the window or restarting Antigravity.</li>
+                <li><strong>Rebuild:</strong> Make sure you ran <code>npm run build</code> in the project folder first!
+                </li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="lesson-1.html" class="btn btn-primary">Next: Start Lesson 1 &rarr;</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ for the Google Cloud Community.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
